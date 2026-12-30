@@ -42,7 +42,7 @@ Two notable coordinate-based observations are:
 - **D504:** minimum heavy-atom distance to catalytic chain C = 6.55 Å. This is proximity, not a direct contact under a 4.5 Å cutoff.
 - **V545:** minimum heavy-atom distance to catalytic chain C = 3.67 Å. This places the reference residue in close geometric proximity to the chain-A/chain-C region; it does not prove that V545A disrupts holoenzyme assembly.
 
-Published functional data already exist for several selected substitutions. For example, Sablina et al. (2007) reported reduced mutant-associated phosphatase activity for P65S, K343E, D504G and V545A, and no detectable Aβ-attributable phosphatase activity in cells expressing L101P. Esplin et al. (2006) reported that G90D reduced binding to B56γ while retaining PR72 interaction. Thus, the present work is not a claim that these mutations are newly discovered or functionally unstudied. S365P, V498E and V500G were reported in colorectal cancer material; a later review listed their functional consequences as unknown.
+Published functional data already exist for several selected substitutions. For example, Sablina et al. (2007) reported reduced mutant-associated phosphatase activity for P65S, K343E, D504G and V545A, and no detectable Aβ-attributable phosphatase activity in cells expressing L101P and V448A. V448A is included in this project’s selected ten-variant panel; these are previously published findings, not new discoveries from this project. Esplin et al. (2006) reported that G90D reduced binding to B56γ while retaining PR72 interaction. Thus, the present work is not a claim that these mutations are newly discovered or functionally unstudied. S365P, V498E and V500G were reported in colorectal cancer material; a later review listed their functional consequences as unknown.
 
 ## Figures
 
@@ -76,6 +76,9 @@ This project linked cancer-patient-reported sequence variants to an experimental
 3. Open 9MF5 in the RCSB Mol* viewer; identify chain A as PPP2R1B, chain B as PPP2R5C and chain C as PPP2CA.
 4. Use the residue positions in the results table to select and highlight the corresponding chain-A residues.
 5. Review methods and measurements documented in the audited CSV and `results/Mutation_Interpretation.md`.
+6. Install the required Python packages from the repository root: `python -m pip install -r requirements.txt`.
+7. Run the structural-analysis script from the repository root: `python analyze_ppp2r1b_structure.py`.
+8. The script checks the ten reference amino-acid identities against chain A and writes `results/PPP2R1B_structure_metrics_reproduced.csv`. Its SASA and chain-distance values reproduce the corresponding measurements in the audited CSV. The script does not reproduce UniProt variant curation, HEAT-repeat assignments, literature review, or Mol* figures.
 
 ## Repository contents
 
@@ -84,4 +87,7 @@ This project linked cancer-patient-reported sequence variants to an experimental
 - `results/PPP2R1B_mutation_structural_results_AUDITED.csv` — PDB checks, HEAT-repeat assignments, SASA, partner distances and evidence notes.
 - `results/PPP2R1B_UniProt_13_natural_variants.csv` — all 13 UniProt variants and selection/exclusion notes.
 - `results/Mutation_Interpretation.md` — variant-by-variant structural interpretation and published evidence.
+- `results/Published_Functional_Evidence.md` — concise summary of previously published functional findings.
+- `analyze_ppp2r1b_structure.py` — Python script to reproduce the ten residues’ SASA and partner-chain distance measurements.
+- `requirements.txt` — Python package requirements (Biopython and NumPy).
 - `references/references.md` — data sources and papers.
