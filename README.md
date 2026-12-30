@@ -85,7 +85,7 @@ This project linked cancer-patient-reported sequence variants to an experimental
 - `data/9MF5.pdb` — downloaded coordinate file.
 - `figures/` — three Mol* image exports and figure captions.
 - `results/PPP2R1B_mutation_structural_results_AUDITED.csv` — PDB checks, HEAT-repeat assignments, SASA, partner distances and evidence notes.
-- `results/PPP2R1B_UniProt_13_natural_variants.csv` — all 13 UniProt variants and selection/exclusion notes.
+- `results/PPP2R1B_UniProt_13_natural_variants.csv` - all 13 UniProt variants and selection/exclusion notes.
 - `results/Mutation_Interpretation.md` — variant-by-variant structural interpretation and published evidence.
 - `results/Published_Functional_Evidence.md` — concise summary of previously published functional findings.
 - `analyze_ppp2r1b_structure.py` — Python script to reproduce the ten residues’ SASA and partner-chain distance measurements.
