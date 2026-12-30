@@ -35,15 +35,18 @@ The starting dataset consists of 13 natural-variant records displayed in UniProt
 
 ## Results
 
-All ten selected reference amino acids are present in chain A and match the wild-type sequence in 9MF5. The selected positions fall in HEAT repeats 2, 3, 9, 11, 13 and 14. The complete SASA and partner-chain distance measurements are in `results/PPP2R1B_mutation_structural_results_AUDITED.csv`.
+All ten selected variants (P65S, G90D, L101P, K343E, S365P, V448A, V498E, V500G, D504G and V545A) are represented in chain A of PDB 9MF5, and their reference amino-acid identities match the deposited wild-type sequence. The selected positions span HEAT repeats 2, 3, 9, 11, 13 and 14. The complete solvent-accessible surface area (SASA) and partner-chain distance measurements are provided in `results/PPP2R1B_mutation_structural_results_AUDITED.csv`.
+
+Calculated residue SASA values range from 0.0 Å² for L101P and S365P to 107.6 Å² for V500G. These values describe the reference residues in the deposited wild-type complex, not mutant proteins.
 
 Two notable coordinate-based observations are:
 
-- **D504:** minimum heavy-atom distance to catalytic chain C = 6.55 Å. This is proximity, not a direct contact under a 4.5 Å cutoff.
-- **V545:** minimum heavy-atom distance to catalytic chain C = 3.67 Å. This places the reference residue in close geometric proximity to the chain-A/chain-C region; it does not prove that V545A disrupts holoenzyme assembly.
+- **D504G (position 504):** the reference D504 residue is 6.55 Å from catalytic chain C. This indicates proximity but is outside the 4.5 Å direct-contact cutoff used here.
+- **V545A (position 545):** the reference V545 residue is 3.67 Å from catalytic chain C, making it the closest selected position to this partner chain. This is geometric proximity; it does not demonstrate that V545A disrupts holoenzyme assembly.
 
-Published functional data already exist for several selected substitutions. For example, Sablina et al. (2007) reported reduced mutant-associated phosphatase activity for P65S, K343E, D504G and V545A, and no detectable Aβ-attributable phosphatase activity in cells expressing L101P and V448A. V448A is included in this project’s selected ten-variant panel; these are previously published findings, not new discoveries from this project. Esplin et al. (2006) reported that G90D reduced binding to B56γ while retaining PR72 interaction. Thus, the present work is not a claim that these mutations are newly discovered or functionally unstudied. S365P, V498E and V500G were reported in colorectal cancer material; a later review listed their functional consequences as unknown.
+Previously published functional findings exist for several selected substitutions. Sablina et al. (2007) reported reduced mutant-associated phosphatase activity for P65S, K343E, D504G and V545A, and no detectable Aβ-attributable phosphatase activity in cells expressing L101P and V448A. V448A is included in this project’s ten-variant panel; these are previously published findings, not new discoveries from this project. Esplin et al. (2006) reported reduced B56γ binding for G90D while PR72 binding was retained. S365P, V498E and V500G were reported in colorectal cancer material; a later review listed their functional consequences as unknown.
 
+These results combine structural measurements from the wild-type 9MF5 complex with previously published experimental evidence. They do not establish that the variants caused cancer, prove clinical pathogenicity, or demonstrate mutation-induced structural disruption. No mutant modelling or experimental validation was performed in this project.
 ## Figures
 
 See `figures/Figure_Captions.md` for full captions and colour key.
@@ -85,7 +88,7 @@ This project linked cancer-patient-reported sequence variants to an experimental
 - `data/9MF5.pdb` — downloaded coordinate file.
 - `figures/` — three Mol* image exports and figure captions.
 - `results/PPP2R1B_mutation_structural_results_AUDITED.csv` — PDB checks, HEAT-repeat assignments, SASA, partner distances and evidence notes.
-- `results/PPP2R1B_UniProt_13_natural_variants.csv` - all 13 UniProt variants and selection/exclusion notes.
+- `results/PPP2R1B_UniProt_13_natural_variants.csv` — all 13 UniProt variants and selection/exclusion notes.
 - `results/Mutation_Interpretation.md` — variant-by-variant structural interpretation and published evidence.
 - `results/Published_Functional_Evidence.md` — concise summary of previously published functional findings.
 - `analyze_ppp2r1b_structure.py` — Python script to reproduce the ten residues’ SASA and partner-chain distance measurements.
