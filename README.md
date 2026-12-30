@@ -1,0 +1,87 @@
+# Structural mapping of cancer-patient-reported PPP2R1B variants in the PP2A holoenzyme
+
+## Project question
+
+Where do selected PPP2R1B amino-acid variants reported in cancer patients occur in the experimentally determined human PP2A holoenzyme structure, and what structural context and previously published functional evidence are available for those positions?
+
+## Target and structural data
+
+- **Gene:** `PPP2R1B`
+- **Protein:** protein phosphatase 2A 65 kDa regulatory subunit A beta isoform (PP2A Aβ scaffold)
+- **UniProt accession:** [P30154](https://www.uniprot.org/uniprotkb/P30154/entry)
+- **Structure:** [RCSB PDB 9MF5](https://www.rcsb.org/structure/9MF5)
+- **Experimental method:** cryo-electron microscopy
+- **Resolution:** 3.20 Å
+- **Complex:** PP2A Aβ–B56γ–Cα heterotrimer
+- **Chains:** A = PPP2R1B; B = PPP2R5C/B56γ; C = PPP2CA/catalytic Cα
+
+The coordinate file is `data/9MF5.pdb`. Chain A is the target. The full PPP2R1B sequence has 601 amino acids; residues 1–24 are not modelled in the deposited coordinates. All ten selected mutation positions are represented in chain A and the reference amino-acid identities were checked against the PDB file.
+
+## Variant data and evidence standard
+
+The starting dataset consists of 13 natural-variant records displayed in UniProt P30154, each described as having been reported in a cancer patient or cancer specimen. The ten-variant structural panel includes P65S, G90D, L101P, K343E, S365P, V448A, V498E, V500G, D504G and V545A. G8R and G15A were excluded because their residues are not modelled in 9MF5. L499I was excluded only to limit the panel to ten variants; this does not imply that it is benign or unimportant.
+
+**Terminology:** “reported in a cancer patient” is not the same as “pathogenic” or “causal.” UniProt patient-context annotations do not, by themselves, demonstrate causality. The report therefore separates (i) database observation, (ii) previous experimental evidence, and (iii) structural hypotheses from this project.
+
+## Methods
+
+1. Retrieved the human PPP2R1B/PP2A Aβ structure from RCSB PDB entry 9MF5.
+2. Transcribed the 13 natural-variant features displayed in UniProt P30154 and selected ten positions represented in chain A.
+3. Checked each reference amino acid and residue number against chain A in the downloaded PDB file.
+4. Visualised the PP2A complex in the RCSB Mol* viewer and highlighted selected PPP2R1B positions.
+5. Calculated residue solvent-accessible surface area (SASA) using Biopython Shrake–Rupley (200 points; 1.4 Å probe radius) with the full deposited complex present.
+6. Calculated minimum Euclidean heavy-atom distances from each selected chain-A residue to chains B and C.
+7. Compared the structural observations with previously published functional studies. No new mutant structures or experiments were generated.
+
+## Results
+
+All ten selected reference amino acids are present in chain A and match the wild-type sequence in 9MF5. The selected positions fall in HEAT repeats 2, 3, 9, 11, 13 and 14. The complete SASA and partner-chain distance measurements are in `results/PPP2R1B_mutation_structural_results_AUDITED.csv`.
+
+Two notable coordinate-based observations are:
+
+- **D504:** minimum heavy-atom distance to catalytic chain C = 6.55 Å. This is proximity, not a direct contact under a 4.5 Å cutoff.
+- **V545:** minimum heavy-atom distance to catalytic chain C = 3.67 Å. This places the reference residue in close geometric proximity to the chain-A/chain-C region; it does not prove that V545A disrupts holoenzyme assembly.
+
+Published functional data already exist for several selected substitutions. For example, Sablina et al. (2007) reported reduced mutant-associated phosphatase activity for P65S, K343E, D504G and V545A, and no detectable Aβ-attributable phosphatase activity in cells expressing L101P. Esplin et al. (2006) reported that G90D reduced binding to B56γ while retaining PR72 interaction. Thus, the present work is not a claim that these mutations are newly discovered or functionally unstudied. S365P, V498E and V500G were reported in colorectal cancer material; a later review listed their functional consequences as unknown.
+
+## Figures
+
+See `figures/Figure_Captions.md` for full captions and colour key.
+
+- `figures/Figure1_Overall_PP2A_Complex.png` — overall heterotrimer view.
+- `figures/Figure2_Selected_PPP2R1B_Region.png` — close-up view of selected mutation-bearing region(s).
+- `figures/Figure3_Interface_Oriented_View.png` — interface-oriented view of selected residues and neighbouring subunits.
+
+The Mol* images show selected residues in yellow. Residue numbers are supplied in the results table rather than being individually labelled on every image.
+
+## Interpretation and limitations
+
+- The work maps variants reported in cancer patients; it does not prove that they caused cancer or are clinically pathogenic.
+- The 9MF5 structure is a 3.20 Å cryo-EM model. Side-chain-level mechanistic claims should be cautious.
+- Residues 1–24 are absent from the chain-A coordinate model; G8R and G15A therefore cannot be visualised in this structure.
+- SASA and distances describe the deposited wild-type reference complex, not mutant proteins.
+- Close distance indicates geometric proximity only; it does not by itself prove a functional contact or mutation-induced disruption.
+- Several variants have previously published functional evidence. Such evidence is summarised separately from new structural observations.
+- No mutant modelling, molecular docking, molecular dynamics, biochemical assays, or cell-based validation were performed in this project.
+- This is a structural-mapping and evidence-integration project following the supplied Project 03 workflow. It is not by itself a novel therapeutic discovery or a validated mechanism.
+
+## What I learned
+
+This project linked cancer-patient-reported sequence variants to an experimentally determined protein complex. It involved retrieving PDB and UniProt data, verifying residue numbering and amino-acid identity, visualising selected residues, calculating solvent accessibility and partner-chain distances, and comparing structural hypotheses with existing functional literature.
+
+## How to reproduce
+
+1. Download PDB 9MF5 from [RCSB](https://www.rcsb.org/structure/9MF5) and save it as `data/9MF5.pdb`.
+2. Review PPP2R1B natural variants in [UniProt P30154](https://www.uniprot.org/uniprotkb/P30154/entry).
+3. Open 9MF5 in the RCSB Mol* viewer; identify chain A as PPP2R1B, chain B as PPP2R5C and chain C as PPP2CA.
+4. Use the residue positions in the results table to select and highlight the corresponding chain-A residues.
+5. Review methods and measurements documented in the audited CSV and `results/Mutation_Interpretation.md`.
+
+## Repository contents
+
+- `data/9MF5.pdb` — downloaded coordinate file.
+- `figures/` — three Mol* image exports and figure captions.
+- `results/PPP2R1B_mutation_structural_results_AUDITED.csv` — PDB checks, HEAT-repeat assignments, SASA, partner distances and evidence notes.
+- `results/PPP2R1B_UniProt_13_natural_variants.csv` — all 13 UniProt variants and selection/exclusion notes.
+- `results/Mutation_Interpretation.md` — variant-by-variant structural interpretation and published evidence.
+- `references/references.md` — data sources and papers.

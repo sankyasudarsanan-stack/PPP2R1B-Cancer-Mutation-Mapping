@@ -1,0 +1,14 @@
+UniProt_feature_ID,Mutation,Position,UniProt_cancer_patient_annotation,Included_in_10_variant_mapping_panel,Reason_for_exclusion_if_not_included,UniProt_feature_URL
+VAR_022895,G8R,8,"lung cancer patient",No,"Residue 8 has no coordinates in 9MF5 chain A",https://web.expasy.org/variant_pages/VAR_022895.html
+VAR_022896,G15A,15,"colorectal cancer patient",No,"Residue 15 has no coordinates in 9MF5 chain A",https://web.expasy.org/variant_pages/VAR_022896.html
+VAR_022897,P65S,65,"lung cancer patient",Yes,,https://web.expasy.org/variant_pages/VAR_022897.html
+VAR_006384,G90D,90,"lung cancer patient",Yes,,https://web.expasy.org/variant_pages/VAR_006384.html
+VAR_022898,L101P,101,"colon adenocarcinoma",Yes,,https://web.expasy.org/variant_pages/VAR_022898.html
+VAR_022899,K343E,343,"lung cancer patient",Yes,,https://web.expasy.org/variant_pages/VAR_022899.html
+VAR_022900,S365P,365,"colorectal cancer patient",Yes,,https://web.expasy.org/variant_pages/VAR_022900.html
+VAR_022901,V448A,448,"colon adenocarcinoma",Yes,,https://web.expasy.org/variant_pages/VAR_022901.html
+VAR_022902,V498E,498,"colorectal cancer patient",Yes,,https://web.expasy.org/variant_pages/VAR_022902.html
+VAR_022903,L499I,499,"colorectal cancer patient",No,"Not included in the selected ten-variant panel; exclusion is a scope decision, not a benignity or pathogenicity assessment",https://web.expasy.org/variant_pages/VAR_022903.html
+VAR_022904,V500G,500,"colorectal cancer patient",Yes,,https://web.expasy.org/variant_pages/VAR_022904.html
+VAR_022905,D504G,504,"lung cancer patient",Yes,,https://web.expasy.org/variant_pages/VAR_022905.html
+VAR_022906,V545A,545,"colon adenocarcinoma",Yes,,https://web.expasy.org/variant_pages/VAR_022906.html
